@@ -3,206 +3,87 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="CERES — Center for Experimental Research and Engineering Sciences. Independent research, engineering, and applied development.">
-  <meta name="theme-color" content="#10243a">
+  <meta name="theme-color" content="#0a1422">
+  <meta name="description" content="CERES — Center for Experimental Research and Engineering Sciences.">
   <title>CERES | Center for Experimental Research and Engineering Sciences</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
-
-  <div class="utility-bar">
-    <div class="container utility-inner">
-      <span>INDEPENDENT RESEARCH ORGANIZATION</span>
-      <span class="utility-right"><span class="status-dot"></span> Official CERES website</span>
-    </div>
-  </div>
-
+  <div class="topline"><span>INSTITUTIONAL RESEARCH NETWORK</span><span class="status"><i></i> SYSTEMS OPERATIONAL</span></div>
   <header class="site-header">
-    <div class="container header-inner">
-      <a class="brand" href="#top" aria-label="CERES home">
-        <svg class="brand-mark" viewBox="0 0 52 52" role="img" aria-label="CERES emblem">
-          <path d="M26 3.5 45.5 14.75v22.5L26 48.5 6.5 37.25v-22.5L26 3.5Z" fill="none" stroke="currentColor" stroke-width="1.6"/>
-          <path d="M35.5 17.2a13 13 0 1 0 0 17.6" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="square"/>
-          <path d="M17 26h18" stroke="currentColor" stroke-width="1.4" opacity=".65"/>
-        </svg>
-        <span class="brand-copy">
-          <strong>CERES</strong>
-          <small>Center for Experimental Research<br>and Engineering Sciences</small>
-        </span>
-      </a>
-
-      <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">
-        <span></span><span></span><span></span>
-      </button>
-
-      <nav class="main-nav" aria-label="Main navigation">
-        <a href="#about">About</a>
-        <a href="#research">Research</a>
-        <a href="#divisions">Divisions</a>
-        <a href="#organization">Organization</a>
-        <a class="nav-contact" href="#contact">Contact <span aria-hidden="true">↗</span></a>
-      </nav>
-    </div>
+    <a class="brand" href="#home" aria-label="CERES home">
+      <span class="brand-mark"><span></span><span></span><span></span><span></span></span>
+      <span class="brand-copy"><strong>CERES</strong><small>RESEARCH &amp; ENGINEERING</small></span>
+    </a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="nav">
+      <a href="#about">ABOUT</a><a href="#research">RESEARCH</a><a href="#divisions">DIVISIONS</a><a href="#organization">ORGANIZATION</a>
+      <a class="nav-contact" href="#contact">CONTACT <span>↗</span></a>
+    </nav>
   </header>
 
-  <main id="main">
-    <section class="hero" id="top">
-      <div class="hero-pattern" aria-hidden="true"></div>
-      <div class="container hero-inner">
-        <div class="hero-copy">
-          <div class="eyebrow"><span class="eyebrow-line"></span> Research · Engineering · Development</div>
-          <h1>Advancing research.<br><em>Expanding possibility.</em></h1>
-          <p class="hero-lede">CERES brings together specialized research and engineering disciplines to investigate complex questions and advance applied scientific development.</p>
-          <div class="hero-actions">
-            <a class="button button-light" href="#about">Discover CERES <span aria-hidden="true">→</span></a>
-            <a class="text-link text-link-light" href="#research">Explore our work <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-        <div class="hero-aside">
-          <div class="hero-aside-rule"></div>
-          <span class="aside-label">OUR APPROACH</span>
-          <p>Independent inquiry.<br>Disciplined investigation.<br>Practical advancement.</p>
-          <span class="aside-index">CERES / OVERVIEW</span>
-        </div>
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-grid"></div><div class="orb orb-one"></div><div class="orb orb-two"></div>
+      <div class="hero-content">
+        <div class="eyebrow"><span class="eyebrow-line"></span> CENTER FOR EXPERIMENTAL RESEARCH AND ENGINEERING SCIENCES</div>
+        <h1>Research beyond<br><em>established limits.</em></h1>
+        <p class="hero-lede">An independent research institution advancing scientific understanding through experimental inquiry, applied engineering, and interdisciplinary investigation.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#research">EXPLORE OUR WORK <span>↗</span></a><a class="text-link" href="#about">ABOUT THE INSTITUTION <span>→</span></a></div>
       </div>
-      <div class="hero-bottom">
-        <div class="container hero-bottom-inner">
-          <span>SCIENTIFIC INVESTIGATION</span>
-          <span class="hero-bottom-center">ENGINEERING & APPLIED DEVELOPMENT</span>
-          <span>INSTITUTIONAL RESEARCH</span>
-        </div>
+      <div class="hero-side">
+        <div class="side-rule"></div><span class="mono">EST. ———</span><span class="side-caption">A framework for<br>the unexplored.</span>
+        <div class="coordinate mono">39° 46' 00.0"N<br>INSTITUTIONAL NETWORK / 01</div>
+      </div>
+      <div class="hero-bottom"><span>INDEPENDENT. INTERDISCIPLINARY. EXPERIMENTAL.</span><span class="mono">CERES / OVERVIEW</span></div>
+    </section>
+
+    <section class="intro section-wrap" id="about">
+      <div class="section-kicker"><span>01</span> / THE INSTITUTION</div>
+      <div class="intro-content">
+        <h2>Understanding the<br><span>unknown starts</span> with inquiry.</h2>
+        <div class="intro-copy"><p class="large-copy">CERES brings together specialized research disciplines to investigate complex questions and develop new approaches to scientific and technological challenges.</p><p>Our work is guided by rigorous observation, controlled experimentation, and the belief that meaningful progress often begins where conventional methods reach their limits.</p></div>
       </div>
     </section>
 
-    <section class="intro-section section-pad" id="about">
-      <div class="container intro-grid">
-        <div class="section-label">
-          <span class="section-number">01</span>
-          <span>ABOUT CERES</span>
-        </div>
-        <div class="intro-main">
-          <p class="kicker">An independent research organization</p>
-          <h2>Complex challenges require<br><span>considered investigation.</span></h2>
-          <div class="intro-bottom">
-            <p class="body-large">The Center for Experimental Research and Engineering Sciences conducts research across scientific, technical, and applied disciplines.</p>
-            <p class="body-copy">Through specialized divisions and multidisciplinary collaboration, CERES undertakes complex research initiatives, develops experimental systems, and supports the advancement of scientific knowledge.</p>
-          </div>
-        </div>
+    <section class="statement">
+      <div class="statement-mark">“</div>
+      <p>Progress is not defined by the questions we can answer, but by the questions we are willing to investigate.</p>
+      <span class="mono">CERES / INSTITUTIONAL PRINCIPLE</span>
+    </section>
+
+    <section class="research section-wrap" id="research">
+      <div class="section-heading"><div><div class="section-kicker"><span>02</span> / AREAS OF WORK</div><h2>Research &amp; Development</h2></div><p>Focused disciplines. Shared knowledge.<br>Unconventional questions.</p></div>
+      <div class="research-grid">
+        <article class="research-card card-bio"><div class="card-art"><div class="molecule"><i></i><i></i><i></i><i></i><i></i><b></b></div><span class="art-label">BIO / 01</span></div><div class="card-info"><span class="mono">FIELD 01</span><h3>Biological Sciences</h3><p>Investigating living systems, biological processes, and the mechanisms that shape them.</p><a href="#divisions">VIEW DIVISION <b>↗</b></a></div></article>
+        <article class="research-card card-chem"><div class="card-art"><div class="hex-pattern"></div><span class="art-label">CHEM / 02</span></div><div class="card-info"><span class="mono">FIELD 02</span><h3>Chemical Research</h3><p>Examining material properties, chemical interactions, and unusual compound behavior.</p><a href="#divisions">VIEW DIVISION <b>↗</b></a></div></article>
+        <article class="research-card card-eng"><div class="card-art"><div class="blueprint"><span></span><span></span><span></span></div><span class="art-label">ENG / 03</span></div><div class="card-info"><span class="mono">FIELD 03</span><h3>Applied Engineering</h3><p>Designing, testing, and evaluating systems under demanding experimental conditions.</p><a href="#divisions">VIEW DIVISION <b>↗</b></a></div></article>
       </div>
     </section>
 
-    <section class="statement-band">
-      <div class="container statement-inner">
-        <div class="statement-symbol" aria-hidden="true">C</div>
-        <p>Research is not limited by the questions already answered, but guided by the questions still worth asking.</p>
-        <span>— CERES PRINCIPLE</span>
-      </div>
+    <section class="divisions section-wrap" id="divisions">
+      <div class="section-kicker"><span>03</span> / RESEARCH STRUCTURE</div>
+      <div class="division-layout"><h2>Specialized by discipline.<br><span>Connected by purpose.</span></h2><div class="division-list">
+        <div><span class="mono">D-01</span><strong>Biological Research</strong><span class="arrow">↗</span></div>
+        <div><span class="mono">D-02</span><strong>Chemical Research</strong><span class="arrow">↗</span></div>
+        <div><span class="mono">D-03</span><strong>Engineering</strong><span class="arrow">↗</span></div>
+        <div><span class="mono">D-04</span><strong>Computational Research</strong><span class="arrow">↗</span></div>
+        <div><span class="mono">D-05</span><strong>Administration &amp; Operations</strong><span class="arrow">↗</span></div>
+        <div><span class="mono">D-06</span><strong>Storage &amp; Archives</strong><span class="arrow">↗</span></div>
+      </div></div>
     </section>
 
-    <section class="research-section section-pad" id="research">
-      <div class="container">
-        <div class="section-heading-row">
-          <div>
-            <div class="section-label"><span class="section-number">02</span><span>OUR WORK</span></div>
-            <h2>Research &amp; development</h2>
-          </div>
-          <p class="heading-note">A coordinated approach to scientific inquiry, technical development, and applied research.</p>
-        </div>
-        <div class="feature-grid">
-          <article class="feature-card feature-card-large">
-            <div class="feature-art art-one" aria-hidden="true"><span class="orbit orbit-a"></span><span class="orbit orbit-b"></span><span class="orbit-core"></span></div>
-            <div class="feature-meta"><span>01 / INVESTIGATION</span><span>RESEARCH</span></div>
-            <h3>Scientific inquiry</h3>
-            <p>Structured investigation into scientific principles, observed phenomena, and emerging areas of study.</p>
-          </article>
-          <article class="feature-card">
-            <div class="feature-art art-two" aria-hidden="true"><div class="blueprint-grid"></div><div class="blueprint-shape"></div></div>
-            <div class="feature-meta"><span>02 / DESIGN</span><span>ENGINEERING</span></div>
-            <h3>Advanced engineering</h3>
-            <p>Design, testing, and evaluation of specialized technologies and experimental systems.</p>
-          </article>
-          <article class="feature-card">
-            <div class="feature-art art-three" aria-hidden="true"><div class="data-lines"></div><div class="data-node"></div></div>
-            <div class="feature-meta"><span>03 / APPLICATION</span><span>DEVELOPMENT</span></div>
-            <h3>Applied development</h3>
-            <p>Translating research outcomes into practical applications, methods, and technical solutions.</p>
-          </article>
-        </div>
-      </div>
+    <section class="organization" id="organization">
+      <div class="org-visual"><div class="rings"><span></span><span></span><span></span><b></b></div><span class="mono visual-caption">CERES / INSTITUTIONAL MODEL</span></div>
+      <div class="org-copy"><div class="section-kicker"><span>04</span> / ORGANIZATION</div><h2>Independent thought.<br><span>Institutional purpose.</span></h2><p>CERES operates as an independent research organization supported by government research funding and institutional partnerships. This structure enables sustained investigation across disciplines while maintaining a focused research mandate.</p><a class="button button-outline" href="#contact">GENERAL INQUIRIES <span>↗</span></a></div>
     </section>
 
-    <section class="divisions-section section-pad" id="divisions">
-      <div class="container divisions-grid">
-        <div class="divisions-intro">
-          <div class="section-label"><span class="section-number">03</span><span>OUR STRUCTURE</span></div>
-          <h2>Specialized divisions.<br><span>Shared purpose.</span></h2>
-          <p class="body-copy">CERES organizes its work across dedicated divisions, enabling focused expertise while supporting collaboration between disciplines.</p>
-          <a class="text-link" href="#contact">Division inquiries <span aria-hidden="true">↗</span></a>
-        </div>
-        <div class="division-list">
-          <a href="#contact" class="division-item"><span class="division-index">01</span><span class="division-name">Biological Research</span><span class="division-arrow">↗</span></a>
-          <a href="#contact" class="division-item"><span class="division-index">02</span><span class="division-name">Chemical Research</span><span class="division-arrow">↗</span></a>
-          <a href="#contact" class="division-item"><span class="division-index">03</span><span class="division-name">Engineering</span><span class="division-arrow">↗</span></a>
-          <a href="#contact" class="division-item"><span class="division-index">04</span><span class="division-name">Computational Research</span><span class="division-arrow">↗</span></a>
-          <a href="#contact" class="division-item"><span class="division-index">05</span><span class="division-name">Administration &amp; Operations</span><span class="division-arrow">↗</span></a>
-          <a href="#contact" class="division-item"><span class="division-index">06</span><span class="division-name">Storage &amp; Archives</span><span class="division-arrow">↗</span></a>
-        </div>
-      </div>
-    </section>
-
-    <section class="organization-section" id="organization">
-      <div class="container organization-grid">
-        <div class="organization-heading">
-          <div class="section-label section-label-light"><span class="section-number">04</span><span>THE ORGANIZATION</span></div>
-          <h2>Independent in approach.<br><em>Collaborative by design.</em></h2>
-        </div>
-        <div class="organization-copy">
-          <p>CERES operates as an independent research organization supported through government research funding and institutional partnerships.</p>
-          <p>Its work is carried out by personnel across scientific, engineering, administrative, and operational fields.</p>
-          <a class="button button-outline-light" href="#contact">General inquiries <span aria-hidden="true">→</span></a>
-        </div>
-      </div>
-    </section>
-
-    <section class="contact-section section-pad" id="contact">
-      <div class="container contact-grid">
-        <div>
-          <div class="section-label"><span class="section-number">05</span><span>CONTACT</span></div>
-          <h2>Connect with<br><span>CERES.</span></h2>
-        </div>
-        <div class="contact-copy">
-          <p class="body-large">For general organizational inquiries, please use the appropriate administrative channels.</p>
-          <p class="body-copy">Further information regarding research activities and institutional matters may be made available through designated points of contact.</p>
-          <div class="contact-note"><span class="status-dot"></span> Public information portal</div>
-        </div>
-      </div>
-    </section>
+    <section class="contact section-wrap" id="contact"><div class="section-kicker"><span>05</span> / CONTACT</div><div class="contact-row"><h2>Start a conversation.</h2><div><p>For general institutional inquiries and research correspondence, contact the CERES administrative office.</p><a href="mailto:contact@ceres-research.org" class="contact-link">GENERAL CORRESPONDENCE <span>↗</span></a><small>Contact details shown are a design placeholder and should be replaced before publication.</small></div></div></section>
   </main>
-
-  <footer class="site-footer">
-    <div class="container footer-main">
-      <a class="brand brand-footer" href="#top">
-        <svg class="brand-mark" viewBox="0 0 52 52" aria-hidden="true">
-          <path d="M26 3.5 45.5 14.75v22.5L26 48.5 6.5 37.25v-22.5L26 3.5Z" fill="none" stroke="currentColor" stroke-width="1.6"/>
-          <path d="M35.5 17.2a13 13 0 1 0 0 17.6" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="square"/>
-          <path d="M17 26h18" stroke="currentColor" stroke-width="1.4" opacity=".65"/>
-        </svg>
-        <span class="brand-copy"><strong>CERES</strong><small>Center for Experimental Research<br>and Engineering Sciences</small></span>
-      </a>
-      <div class="footer-description">Advancing research through investigation, engineering, and applied development.</div>
-      <a class="back-top" href="#top">Back to top ↑</a>
-    </div>
-    <div class="container footer-bottom">
-      <span>© <span id="year"></span> CERES. All rights reserved.</span>
-      <span>Center for Experimental Research and Engineering Sciences</span>
-      <span class="footer-status"><span class="status-dot"></span> Public information</span>
-    </div>
-  </footer>
-
+  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark"><span></span><span></span><span></span><span></span></span><span class="brand-copy"><strong>CERES</strong><small>RESEARCH &amp; ENGINEERING</small></span></a><span class="mono">CENTER FOR EXPERIMENTAL RESEARCH AND ENGINEERING SCIENCES</span><span class="mono">© <span id="year"></span> CERES</span></footer>
   <script src="script.js"></script>
 </body>
 </html>
