@@ -22,16 +22,15 @@ if (applicationForm && submitButton) {
     event.preventDefault();
     if (!applicationForm.reportValidity()) return;
 
-    if (!SUPABASE_PUBLISHABLE_KEY || SUPABASE_PUBLISHABLE_KEY === "sb_publishable_A8jZHrZj7E8xqfMDreB6Qg_9XIRZ8kl") {
+    if (!SUPABASE_PUBLISHABLE_KEY || SUPABASE_PUBLISHABLE_KEY === "PASTE_YOUR_SUPABASE_PUBLISHABLE_KEY_HERE") {
       setStatus("The application portal is not fully configured yet. Please try again later.", "error");
       return;
     }
-
-    const form = new FormData(applicationForm);
-    if (form.get("fictional_character_confirmation") !== "Confirmed") {
-      setStatus("Please confirm that this is a fictional character application.", "error");
-      return;
-    }
+        const form = new FormData(applicationForm);
+        if (form.get("fictional_character_confirmation") !== "Confirmed") {
+          setStatus("Please confirm that this is a fictional character application.", "error");
+          return;
+        }
 
     const payload = {
       character_name: String(form.get("character_full_name") || "").trim(),
