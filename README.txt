@@ -1,23 +1,7 @@
-CERES PUBLIC WEBSITE — VERSION 2
+CERES PUBLIC PERSONNEL APPLICATION — PROTOTYPE
 
-This is a complete redesigned replacement for the first public-site version.
-The visual direction is dark navy / steel blue, with layered sections, restrained
-technical graphics, and a more formal institutional layout.
+Upload apply.html, apply.css, and apply.js to the ROOT of your CERES-Official GitHub repository.
+After GitHub Pages deploys, open:
+https://lumensimulation.github.io/CERES-Official/apply.html
 
-FILES
-- index.html
-- style.css
-- script.js
-
-PUBLISHING / REPLACING THE CURRENT VERSION
-1. Extract this ZIP.
-2. Open your CERES-Official GitHub repository.
-3. Upload the three files above to the repository's main/root folder.
-4. Choose to replace the existing files when GitHub asks.
-5. Commit the changes. GitHub Pages should update automatically.
-
-IMPORTANT
-The contact email is explicitly marked as a placeholder in the page. Replace it
-with a real contact address or remove that section before treating it as final.
-This is a public-facing static website; do not put private employee records,
-passwords, or restricted documents in this repository.
+IMPORTANT: This is a front-end prototype. It generates a formatted application preview in the applicant's browser but DOES NOT transmit, save, or deliver applications. Do not use it to collect real-world personal information. A secure backend or connected form service is required before public submissions can be received and reviewed. All character information should be fictional.
