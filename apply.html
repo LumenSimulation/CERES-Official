@@ -30,7 +30,7 @@
       <p><strong>Applicant notice</strong><br>This is a fictional, collaborative roleplay experience. Submit a fictional employee character only. Applications are reviewed and approved manually; submission does not guarantee acceptance.</p>
     </div>
 
-    <form id="application-form" action="https://formspree.io/f/xeagwveq" method="POST">
+    <form id="application-form" novalidate>
       <input type="hidden" name="_subject" value="[CERES] New Personnel Application">
       <input type="hidden" name="form_type" value="CERES Personnel Application">
 
@@ -99,7 +99,8 @@
         <div><strong>SUBMISSION ROUTE</strong><small>PERSONNEL DIVISION · EXTERNAL INTAKE</small></div>
         <button type="submit" id="submit-button">Submit application <span>→</span></button>
       </div>
-      <p class="form-footnote">Your application will be transmitted to the CERES personnel intake mailbox through Formspree. Do not include real-world sensitive or confidential information.</p>
+      <p class="form-footnote">Your application is submitted to the CERES personnel database. A notification copy is also sent through the existing personnel intake form. Do not include real-world sensitive or confidential information.</p>
+      <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
     </form>
   </main>
 
